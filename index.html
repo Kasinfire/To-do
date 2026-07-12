@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>tareas_frontend</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+  <div id="app" class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold mb-4 text-gray-800">Lista de tareas</h1>
+
+    <div class="flex gap-2 mb-4">
+      <input
+        type="text"
+        id="newTaskInput"
+        placeholder="Añade una nueva tarea"
+        class="flex-1 border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+      />
+      <button
+        id="addTaskBttn"
+        class="bg-blue-500 hover:bg-blue-600 text-white font-semibold px-4 py-2 rounded"
+      >
+        Añadir
+      </button>
+    </div>
+
+    <div id="taskList" class="flex flex-col gap-2"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
